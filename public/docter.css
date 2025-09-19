@@ -1,0 +1,90 @@
+.section1 {
+    padding: 20px;
+    margin-top: 20px;
+    background-color: #fff;
+    border: 1px solid #ddd; 
+    border-radius: 8px;
+    max-width: 850px;
+  }
+
+  .section1 .fl{
+    width: 100px;
+    height: 100px;
+    margin-left: 20px;
+  }
+
+  .section1 .kl .bx i{
+    width: 100px;
+    height: 100px;
+    margin-left: 20px;
+  }
+
+  .pankaj{
+    border:1px solid gray;
+    border-radius: 5px;
+    padding: 10px 10px;
+    font-size: 13px;
+
+  }
+
+  .pankaj .er a{
+    
+    
+    padding: 10px 10px;
+    font-size: 20px;
+    outline: none;
+    text-decoration: none;
+
+  }
+
+
+
+
+ 
+  
+
+  
+  
+  .section2 {
+    
+   padding: 10px;
+   margin-top: 20px;
+    background-color: #fff; 
+    border: 1px solid #ddd; 
+    border-radius: 8px;
+    max-width: 500px;
+    height: 700px;
+    display: flex;
+    margin-bottom: 200px;
+   
+    display: flex;
+    justify-items: center;
+    justify-self: center;
+    stroke-width: 1px;
+
+  }
+  .section2 .clickable-header{
+    margin: 0px;
+  }
+
+
+  button {
+    padding: 8px 16px;
+    background-color: #007bff; 
+    color: #fff; 
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+  }
+  
+   
+  .booking-button {
+    margin-left: 88px;
+   
+ 
+  }
+  .booking-button h6{
+    color: chocolate;
+ 
+  }
+ 
